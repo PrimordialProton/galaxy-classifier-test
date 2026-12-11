@@ -1,5 +1,105 @@
 [
   {
+    "obs_id": "126658940",
+    "target_name": "CWEBTILE-6-11",
+    "instrument": "NIRCAM/IMAGE",
+    "obs_release": "60046.50736106",
+    "category": "other",
+    "confidence": 96.6,
+    "thumbnail": "thumbnails/126658940.jpg",
+    "processed_at": "2026-12-11T22:47:25.847788+00:00"
+  },
+  {
+    "obs_id": "126730992",
+    "target_name": "CWEBTILE-7-14",
+    "instrument": "NIRCAM/IMAGE",
+    "obs_release": "60046.69607625",
+    "category": "other",
+    "confidence": 98.3,
+    "thumbnail": "thumbnails/126730992.jpg",
+    "processed_at": "2026-12-11T22:47:25.241262+00:00"
+  },
+  {
+    "obs_id": "126727791",
+    "target_name": "CWEBTILE-6-14",
+    "instrument": "NIRCAM/IMAGE",
+    "obs_release": "60046.70583317",
+    "category": "other",
+    "confidence": 99.8,
+    "thumbnail": "thumbnails/126727791.jpg",
+    "processed_at": "2026-12-11T22:47:24.660924+00:00"
+  },
+  {
+    "obs_id": "126737644",
+    "target_name": "CWEBTILE-7-13",
+    "instrument": "NIRCAM/IMAGE",
+    "obs_release": "60046.71437491",
+    "category": "other",
+    "confidence": 98.9,
+    "thumbnail": "thumbnails/126737644.jpg",
+    "processed_at": "2026-12-11T22:47:24.107404+00:00"
+  },
+  {
+    "obs_id": "126732248",
+    "target_name": "CWEBTILE-6-13",
+    "instrument": "NIRCAM/IMAGE",
+    "obs_release": "60046.73001146",
+    "category": "other",
+    "confidence": 99.9,
+    "thumbnail": "thumbnails/126732248.jpg",
+    "processed_at": "2026-12-11T22:47:23.510196+00:00"
+  },
+  {
+    "obs_id": "126740896",
+    "target_name": "CWEBTILE-6-8",
+    "instrument": "MIRI/IMAGE",
+    "obs_release": "60046.75899302",
+    "category": "other",
+    "confidence": 100.0,
+    "thumbnail": "thumbnails/126740896.jpg",
+    "processed_at": "2026-12-11T22:47:22.898268+00:00"
+  },
+  {
+    "obs_id": "126944356",
+    "target_name": "CWEBTILE-4-18",
+    "instrument": "MIRI/IMAGE",
+    "obs_release": "60047.94991882",
+    "category": "other",
+    "confidence": 100.0,
+    "thumbnail": "thumbnails/126944356.jpg",
+    "processed_at": "2026-12-11T22:47:22.464448+00:00"
+  },
+  {
+    "obs_id": "127234103",
+    "target_name": "CWEBTILE-7-15",
+    "instrument": "MIRI/IMAGE",
+    "obs_release": "60048.47175928",
+    "category": "other",
+    "confidence": 100.0,
+    "thumbnail": "thumbnails/127234103.jpg",
+    "processed_at": "2026-12-11T22:47:22.065084+00:00"
+  },
+  {
+    "obs_id": "127234702",
+    "target_name": "CWEBTILE-6-15",
+    "instrument": "MIRI/IMAGE",
+    "obs_release": "60048.49393518",
+    "category": "other",
+    "confidence": 100.0,
+    "thumbnail": "thumbnails/127234702.jpg",
+    "processed_at": "2026-12-11T22:47:21.673422+00:00"
+  },
+  {
+    "obs_id": "224118098",
+    "target_name": "GS-MEDIUM-HST",
+    "instrument": "NIRCAM/IMAGE",
+    "obs_release": "60225.95444437",
+    "category": "other",
+    "confidence": 99.9,
+    "thumbnail": "thumbnails/224118098.jpg",
+    "processed_at": "2026-12-11T22:47:21.281661+00:00"
+  },
+  {
     "obs_id": "126734308",
     "target_name": "CWEBTILE-6-14",
     "instrument": "NIRCAM/IMAGE",
@@ -498,105 +598,5 @@
     "confidence": 99.9,
     "thumbnail": "thumbnails/224118212.jpg",
     "processed_at": "2026-12-06T15:02:13.897026+00:00"
-  },
-  {
-    "obs_id": "127234737",
-    "target_name": "CWEBTILE-6-17",
-    "instrument": "NIRCAM/IMAGE",
-    "obs_release": "60048.6241897",
-    "category": "other",
-    "confidence": 98.6,
-    "thumbnail": "thumbnails/127234737.jpg",
-    "processed_at": "2026-12-05T15:03:46.212538+00:00"
-  },
-  {
-    "obs_id": "127174188",
-    "target_name": "CWEBTILE-6-18",
-    "instrument": "NIRCAM/IMAGE",
-    "obs_release": "60048.65607633",
-    "category": "other",
-    "confidence": 99.2,
-    "thumbnail": "thumbnails/127174188.jpg",
-    "processed_at": "2026-12-05T15:03:45.869699+00:00"
-  },
-  {
-    "obs_id": "127234885",
-    "target_name": "CWEBTILE-7-18",
-    "instrument": "NIRCAM/IMAGE",
-    "obs_release": "60049.52888886",
-    "category": "other",
-    "confidence": 99.5,
-    "thumbnail": "thumbnails/127234885.jpg",
-    "processed_at": "2026-12-05T15:03:45.502296+00:00"
-  },
-  {
-    "obs_id": "127231871",
-    "target_name": "CWEBTILE-4-6",
-    "instrument": "NIRCAM/IMAGE",
-    "obs_release": "60049.81656237",
-    "category": "other",
-    "confidence": 99.9,
-    "thumbnail": "thumbnails/127231871.jpg",
-    "processed_at": "2026-12-05T15:03:45.133834+00:00"
-  },
-  {
-    "obs_id": "127234062",
-    "target_name": "CWEBTILE-4-7",
-    "instrument": "NIRCAM/IMAGE",
-    "obs_release": "60049.82403924",
-    "category": "other",
-    "confidence": 99.4,
-    "thumbnail": "thumbnails/127234062.jpg",
-    "processed_at": "2026-12-05T15:03:44.816521+00:00"
-  },
-  {
-    "obs_id": "127234074",
-    "target_name": "CWEBTILE-4-8",
-    "instrument": "NIRCAM/IMAGE",
-    "obs_release": "60049.86275452",
-    "category": "other",
-    "confidence": 93.0,
-    "thumbnail": "thumbnails/127234074.jpg",
-    "processed_at": "2026-12-05T15:03:44.479254+00:00"
-  },
-  {
-    "obs_id": "127234722",
-    "target_name": "CWEBTILE-4-10",
-    "instrument": "MIRI/IMAGE",
-    "obs_release": "60049.88020832",
-    "category": "other",
-    "confidence": 100.0,
-    "thumbnail": "thumbnails/127234722.jpg",
-    "processed_at": "2026-12-05T15:03:44.165658+00:00"
-  },
-  {
-    "obs_id": "127234728",
-    "target_name": "CWEBTILE-4-11",
-    "instrument": "NIRCAM/IMAGE",
-    "obs_release": "60049.88071753",
-    "category": "other",
-    "confidence": 98.1,
-    "thumbnail": "thumbnails/127234728.jpg",
-    "processed_at": "2026-12-05T15:03:43.996641+00:00"
-  },
-  {
-    "obs_id": "226940194",
-    "target_name": "COSMOS-1",
-    "instrument": "NIRCAM/IMAGE",
-    "obs_release": "60099.9894675",
-    "category": "other",
-    "confidence": 99.7,
-    "thumbnail": "thumbnails/226940194.jpg",
-    "processed_at": "2026-12-05T15:03:43.642827+00:00"
-  },
-  {
-    "obs_id": "224874567",
-    "target_name": "GS-MEDIUM-HST",
-    "instrument": "NIRCAM/IMAGE",
-    "obs_release": "60226.34136571",
-    "category": "other",
-    "confidence": 99.9,
-    "thumbnail": "thumbnails/224874567.jpg",
-    "processed_at": "2026-12-05T15:03:43.209192+00:00"
   }
 ]
